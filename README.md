@@ -68,7 +68,7 @@ Il divario di genere nel settore tecnologico non è solo un numero, è un'**occa
 
 ### Setup
 
-- Scaricare la cartella del progetto dal seguente link drive: https://drive.google.com/file/d/1jL1W59EdVssVRK4xZEAplfK8NrF-bLUC/view?usp=sharing
+- Scaricare la cartella del progetto dal seguente link drive: https://drive.google.com/file/d/1-Wn4y7rNWjqdvHu5yuAUIGzgaf6WlOEp/view?usp=sharing
 - Aprire la cartella del progetto e per un avvio rapido e semplice scegliere tra uno dei due file di avvio (avvio_MacOS.command / avvio_Windows.bat)
 - L'applicazione sarà disponibile su `http://localhost:5173/`
 - Aprire il seguente link sul proprio browser.
